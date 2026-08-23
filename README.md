@@ -1,6 +1,6 @@
-﻿# OldPhonePadApp
+﻿# Old Phone Keypad Simulator
 
-[![.NET Build and Test](https://github.com/neylynn/OldPhonePadApp/actions/workflows/dotnet.yml/badge.svg)](https://github.com/neylynn/OldPhonePadApp/actions)
+[![.NET Build and Test](https://github.com/neylynn/old-phone-keypad/actions/workflows/dotnet.yml/badge.svg)](https://github.com/neylynn/old-phone-keypad/actions)
 
 A C# console app simulating an old mobile phone keypad.
 
@@ -20,10 +20,10 @@ A C# console app simulating an old mobile phone keypad.
 ## Installation
 ```bash
 # Clone the repository
-git clone https://github.com/neylynn/OldPhonePadApp.git
+git clone https://github.com/neylynn/old-phone-keypad.git
 
 # Change into the directory
-cd OldPhonePadApp
+cd old-phone-keypad
 
 # Build the project
 dotnet build
