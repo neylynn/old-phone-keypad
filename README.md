@@ -2,37 +2,55 @@
 
 [![.NET Build and Test](https://github.com/neylynn/old-phone-keypad/actions/workflows/dotnet.yml/badge.svg)](https://github.com/neylynn/old-phone-keypad/actions)
 
-A C# console app simulating an old mobile phone keypad.
+A C# console application that simulates text input using the multi-tap method of classic mobile phone keypads.
 
 ## Structure
-- `Program.cs` : Console UI
-- `OldPhonePadService.cs` : Business logic (key decoding)
-- `OldPhonePadApp.Tests` : xUnit tests
+
+* `Program.cs` — Console UI
+* `OldPhonePadService.cs` — Business logic for key decoding
+* `OldPhonePadApp.Tests/` — xUnit tests
 
 ## Features
-- from Old Phone Pad's key input to desire result for text messaging
-- can test app in local 
-- using github's test automation feature after push 
+
+* Converts old mobile phone keypad input into text messages
+* Supports local build and execution
+* Automated build and test using GitHub Actions
+* Unit tests with xUnit
 
 ## Technologies
-- .NET (specify version: .NET 8.0)
+
+* C#
+* .NET 8.0
+* xUnit
+* GitHub Actions
 
 ## Installation
+
+### Clone the repository
+
 ```bash
-# Clone the repository
 git clone https://github.com/neylynn/old-phone-keypad.git
-
-# Change into the directory
 cd old-phone-keypad
+```
 
-# Build the project
+### Build the project
+
+```bash
 dotnet build
+```
 
-# Run the app [go to /OldPhonePadApp]
-dotnet run
+### Run the application
 
-# Test the app [go to /OldPhonePadApp.Tests]
+```bash
+dotnet run --project OldPhonePadApp
+```
+
+### Run tests
+
+```bash
 dotnet test
+```
 
+## GitHub Actions
 
-
+The project uses GitHub Actions to automatically build and test the application whenever changes are pushed to the repository.
